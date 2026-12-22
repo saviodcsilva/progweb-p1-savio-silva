@@ -65,6 +65,10 @@ export const clienteView = {
     el.cancelar.classList.toggle('d-none', !editandoId);
   },
 
+  focarTitulo() {
+    document.querySelector('#titulo-clientes').focus();
+  },
+
   preencherForm(cliente) {
     el.form.nome.value = cliente.nome;
     el.form.email.value = cliente.email;

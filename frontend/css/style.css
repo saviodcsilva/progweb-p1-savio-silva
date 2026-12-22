@@ -9,3 +9,8 @@ tr.editando > td {
 .numero {
   font-variant-numeric: tabular-nums;
 }
+
+#titulo-clientes:focus {
+  outline: 3px solid #17468c;
+  outline-offset: 3px;
+}

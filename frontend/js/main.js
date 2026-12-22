@@ -65,6 +65,7 @@ async function removerCliente(id) {
     aviso.sucesso('Cliente removido.');
     if (clientes.get().editandoId === id) cancelarEdicaoCliente();
     await carregarClientes();
+    clienteView.focarTitulo();
   } catch (e) {
     aviso.erro(e.message);
   }
