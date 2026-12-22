@@ -46,6 +46,7 @@ async function salvarCliente(dados) {
 }
 
 function editarCliente(id) {
+  aviso.limpar();
   const cliente = clientes.get().clientes.find((c) => c.id === id);
   clienteView.preencherForm(cliente);
   clientes.set({ editandoId: id });
@@ -64,6 +65,7 @@ async function removerCliente(id) {
     aviso.sucesso('Cliente removido.');
     if (clientes.get().editandoId === id) cancelarEdicaoCliente();
     await carregarClientes();
+    clienteView.focarTitulo();
   } catch (e) {
     aviso.erro(e.message);
   }
